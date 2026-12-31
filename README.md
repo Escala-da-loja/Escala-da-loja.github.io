@@ -1,0 +1,1 @@
+# Escala-da-loja.github.io
